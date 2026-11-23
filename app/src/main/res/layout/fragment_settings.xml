@@ -70,6 +70,7 @@
             style="@style/SettingsRow"
             android:layout_marginTop="28dp"
             android:drawableStart="@drawable/ic_bookings"
+            android:id="@+id/bookingsRow"
             android:text="@string/my_bookings" />
 
         <TextView
@@ -88,6 +89,7 @@
             style="@style/SettingsRow"
             android:layout_marginTop="8dp"
             android:drawableStart="@drawable/ic_connect_car"
+            android:id="@+id/connectRow"
             android:text="@string/connect_car" />
 
         <View

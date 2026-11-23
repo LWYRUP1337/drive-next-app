@@ -27,6 +27,9 @@
             android:text="@string/search_results" />
     </FrameLayout>
 
+    <androidx.appcompat.widget.SearchView android:id="@+id/resultQuery"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"

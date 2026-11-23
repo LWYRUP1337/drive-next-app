@@ -131,4 +131,9 @@
         <item>ноябре</item>
         <item>декабре</item>
     </string-array>
+    <string name="rental_checkout">Оформление аренды</string>
+    <string name="car_summary">%1$s %2$s\n%3$s за сутки\n%4$s · %5$s</string>
+    <string name="bookings_empty">Бронирования отсутствуют</string>
+    <string name="add_vehicle">Добавление автомобиля</string>
+    <string name="vehicle_fields">Марка и модель автомобиля</string>
 </resources>

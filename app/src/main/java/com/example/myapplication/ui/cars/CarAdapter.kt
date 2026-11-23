@@ -8,7 +8,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.myapplication.R
 import com.example.myapplication.domain.Car
 
-class CarAdapter : RecyclerView.Adapter<CarAdapter.CarViewHolder>() {
+class CarAdapter(private val open: (Car, Int) -> Unit) : RecyclerView.Adapter<CarAdapter.CarViewHolder>() {
 
     private var cars: List<Car> = emptyList()
 
@@ -26,7 +26,7 @@ class CarAdapter : RecyclerView.Adapter<CarAdapter.CarViewHolder>() {
 
     override fun getItemCount(): Int = cars.size
 
-    class CarViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+    inner class CarViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         private val model: TextView = itemView.findViewById(R.id.tvModel)
         private val brand: TextView = itemView.findViewById(R.id.tvBrand)
         private val price: TextView = itemView.findViewById(R.id.tvPrice)
@@ -34,6 +34,8 @@ class CarAdapter : RecyclerView.Adapter<CarAdapter.CarViewHolder>() {
         private val fuel: TextView = itemView.findViewById(R.id.tvFuel)
 
         fun bind(car: Car) {
+            itemView.findViewById<View>(R.id.btnBook).setOnClickListener { open(car, R.string.rental_checkout) }
+            itemView.findViewById<View>(R.id.btnDetails).setOnClickListener { open(car, R.string.details) }
             model.text = car.model
             brand.text = car.brand
             price.text = itemView.context.getString(R.string.price_value, car.pricePerDay)

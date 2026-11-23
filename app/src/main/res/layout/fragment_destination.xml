@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="20dp" android:orientation="vertical">
+    <ImageButton android:id="@+id/destinationBack" android:layout_width="48dp"
+        android:layout_height="48dp" android:src="@drawable/ic_back" android:contentDescription="@string/back"/>
+    <TextView android:id="@+id/destinationTitle" style="@style/ScreenTitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/destinationBody" style="@style/Text"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/vehicleInput" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:hint="@string/vehicle_fields" android:inputType="textCapWords"/>
+</LinearLayout>
