@@ -1,6 +1,6 @@
 package com.example.myapplication.ui.search
 
-import com.example.myapplication.ui.main.DestinationFragment
+import com.example.myapplication.ui.rental.openCar
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
@@ -19,8 +19,7 @@ class SearchResultsFragment : Fragment(R.layout.fragment_search_results) {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         val adapter = CarAdapter { car, title ->
-            (requireActivity() as com.example.myapplication.ui.main.MainActivity)
-                .openScreen(DestinationFragment.forCar(title, car))
+            openCar(car, title)
         }
         val recyclerView = view.findViewById<RecyclerView>(R.id.recyclerView)
         recyclerView.layoutManager = LinearLayoutManager(requireContext())

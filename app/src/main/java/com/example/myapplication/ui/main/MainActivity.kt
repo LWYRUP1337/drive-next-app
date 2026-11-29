@@ -9,6 +9,8 @@ import androidx.fragment.app.commit
 import com.example.myapplication.R
 import com.example.myapplication.ui.favorites.FavoritesFragment
 import com.example.myapplication.ui.home.HomeFragment
+import com.example.myapplication.ui.rental.BookingsFragment
+import com.example.myapplication.ui.rental.BookingSuccessFragment
 import com.example.myapplication.ui.settings.SettingsFragment
 
 class MainActivity : AppCompatActivity() {
@@ -46,6 +48,18 @@ class MainActivity : AppCompatActivity() {
             replace(R.id.container, fragment)
             addToBackStack(null)
         }
+    }
+
+    fun goHome() = selectTab(Tab.HOME)
+
+    fun showBookingSuccess() {
+        goHome()
+        openScreen(BookingSuccessFragment())
+    }
+
+    fun showBookings() {
+        selectTab(Tab.SETTINGS)
+        openScreen(BookingsFragment())
     }
 
     private fun selectTab(tab: Tab) {

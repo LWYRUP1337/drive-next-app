@@ -1,6 +1,6 @@
 package com.example.myapplication.ui.home
 
-import com.example.myapplication.ui.main.DestinationFragment
+import com.example.myapplication.ui.rental.openCar
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
@@ -22,8 +22,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         val adapter = CarAdapter { car, title ->
-            (requireActivity() as com.example.myapplication.ui.main.MainActivity)
-                .openScreen(DestinationFragment.forCar(title, car))
+            openCar(car, title)
         }
         val recyclerView = view.findViewById<RecyclerView>(R.id.recyclerView)
         recyclerView.layoutManager = LinearLayoutManager(requireContext())

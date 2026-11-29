@@ -6,5 +6,7 @@ data class Car(
     val model: String,
     val pricePerDay: Int,
     val transmission: String,
-    val fuel: String
+    val fuel: String,
+    val address: String = "",
+    val description: String = ""
 )

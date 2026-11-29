@@ -1,6 +1,7 @@
 package com.example.myapplication.ui.settings
 
 import com.example.myapplication.ui.main.DestinationFragment
+import com.example.myapplication.ui.rental.BookingsFragment
 import android.os.Bundle
 import android.view.View
 import android.widget.ImageView
@@ -29,7 +30,7 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
         viewModel.avatar.observe(viewLifecycleOwner) { avatar.showAvatar(it, R.drawable.ic_person) }
 
         view.findViewById<View>(R.id.bookingsRow).setOnClickListener {
-            (requireActivity() as MainActivity).openScreen(DestinationFragment.forPage(R.string.my_bookings))
+            (requireActivity() as MainActivity).openScreen(BookingsFragment())
         }
         view.findViewById<View>(R.id.connectRow).setOnClickListener {
             (requireActivity() as MainActivity).openScreen(DestinationFragment.forPage(R.string.add_vehicle))
