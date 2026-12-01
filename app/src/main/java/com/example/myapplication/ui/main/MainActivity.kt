@@ -9,6 +9,7 @@ import androidx.fragment.app.commit
 import com.example.myapplication.R
 import com.example.myapplication.ui.favorites.FavoritesFragment
 import com.example.myapplication.ui.home.HomeFragment
+import com.example.myapplication.ui.listing.VehicleListingSuccessFragment
 import com.example.myapplication.ui.rental.BookingsFragment
 import com.example.myapplication.ui.rental.BookingSuccessFragment
 import com.example.myapplication.ui.settings.SettingsFragment
@@ -51,6 +52,13 @@ class MainActivity : AppCompatActivity() {
     }
 
     fun goHome() = selectTab(Tab.HOME)
+
+    fun showSettings() = selectTab(Tab.SETTINGS)
+
+    fun showVehicleListingSuccess() {
+        goHome()
+        openScreen(VehicleListingSuccessFragment())
+    }
 
     fun showBookingSuccess() {
         goHome()

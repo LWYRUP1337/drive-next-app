@@ -1,6 +1,6 @@
 package com.example.myapplication.ui.settings
 
-import com.example.myapplication.ui.main.DestinationFragment
+import com.example.myapplication.ui.listing.VehicleListingFragment
 import com.example.myapplication.ui.rental.BookingsFragment
 import android.os.Bundle
 import android.view.View
@@ -33,7 +33,7 @@ class SettingsFragment : Fragment(R.layout.fragment_settings) {
             (requireActivity() as MainActivity).openScreen(BookingsFragment())
         }
         view.findViewById<View>(R.id.connectRow).setOnClickListener {
-            (requireActivity() as MainActivity).openScreen(DestinationFragment.forPage(R.string.add_vehicle))
+            (requireActivity() as MainActivity).openScreen(VehicleListingFragment())
         }
         view.findViewById<View>(R.id.profileRow).setOnClickListener {
             (requireActivity() as MainActivity).openScreen(ProfileFragment())

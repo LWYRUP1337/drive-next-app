@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="listing_intro">Стать арендодателем</string>
+    <string name="listing_intro_text">Подключите свой автомобиль к DriveNext, чтобы подготовить его к сдаче в аренду.</string>
+    <string name="listing_process">Как это работает</string>
+    <string name="listing_process_text">Укажите адрес, расскажите об автомобиле и добавьте его фотографии.</string>
+    <string name="listing_rules">Простые правила</string>
+    <string name="listing_rules_text">Проверьте характеристики и покажите состояние машины на фотографиях.</string>
+    <string name="listing_support">Мы поддержим вас</string>
+    <string name="listing_support_text">Если потребуется подсказка, вернитесь в настройки и откройте раздел помощи.</string>
+    <string name="listing_start">Начать</string>
+    <string name="listing_next">Далее</string>
+    <string name="listing_send">Отправить</string>
+    <string name="listing_address">Где находится автомобиль?</string>
+    <string name="listing_year">Год выпуска</string>
+    <string name="listing_brand">Марка автомобиля</string>
+    <string name="listing_model">Модель</string>
+    <string name="listing_transmission">Трансмиссия</string>
+    <string name="listing_mileage">Пробег, км</string>
+    <string name="listing_description">Добавьте описание</string>
+    <string name="listing_photos">Добавление фотографий</string>
+    <string name="listing_photo_count">Фотографии: %1$d из %2$d</string>
+    <string name="listing_photo">Фотография %1$d</string>
+    <string name="listing_gallery">Выбрать из галереи</string>
+    <string name="listing_camera">Сделать снимок</string>
+    <string name="listing_more_photos">Добавить ещё один снимок?</string>
+    <string name="listing_photo_done">Готово</string>
+    <string name="listing_photo_error">Не удалось добавить одну или несколько фотографий. Попробуйте снова.</string>
+    <string name="listing_camera_error">Не удалось открыть камеру. Попробуйте выбрать фотографии из галереи.</string>
+    <string name="listing_submit_error">Не удалось сохранить автомобиль. Попробуйте снова.</string>
+    <string name="listing_success">Ваш автомобиль добавлен</string>
+    <string name="listing_approved">Поздравляем! Ваш автомобиль одобрен.</string>
+    <string name="listing_home">На главную</string>
+    <string-array name="listing_transmissions">
+        <item>Выберите трансмиссию</item>
+        <item>Механическая</item>
+        <item>Автоматическая</item>
+        <item>Роботизированная</item>
+        <item>Вариатор</item>
+    </string-array>
+</resources>
